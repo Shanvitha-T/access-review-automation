@@ -1,0 +1,9 @@
+app_id,app_name,owner_team,criticality
+APP01,Payroll,Finance Systems,High
+APP02,General Ledger,Finance Systems,High
+APP03,HR Portal,HR Systems,Medium
+APP04,CRM,Sales Operations,Medium
+APP05,Customer Database,Data Governance,High
+APP06,Document Management,IT Services,Low
+APP07,Ticketing,IT Services,Low
+APP08,Contract Repository,Legal Operations,Medium
